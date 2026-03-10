@@ -1,0 +1,6 @@
+flowchart LR
+    ProfileConfig --> Session[Create session]
+    Session --> Backend[Backend startup]
+    Backend --> Action[Execute action]
+    Action --> Result[Capture result]
+    Result --> Store[Persist session state]

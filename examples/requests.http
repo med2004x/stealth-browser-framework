@@ -1,0 +1,19 @@
+### List profiles
+GET http://localhost:8080/profiles
+
+### Create session
+POST http://localhost:8080/sessions
+Content-Type: application/json
+
+{
+  "profile_id": "market-intel",
+  "start_url": "https://example.test/dashboard"
+}
+
+### Run action
+POST http://localhost:8080/sessions/session_0001/actions
+Content-Type: application/json
+
+{
+  "action": "capture_text"
+}

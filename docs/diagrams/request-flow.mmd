@@ -1,0 +1,9 @@
+sequenceDiagram
+    Operator->>API: POST /sessions
+    API->>Profiles: Load selected profile
+    API->>Pool: Reserve slot
+    Pool->>Backend: Start session
+    Backend-->>API: session id
+    Operator->>API: POST /sessions/{id}/actions
+    API->>Backend: Execute action
+    Backend-->>Operator: action result

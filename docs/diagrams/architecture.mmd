@@ -1,0 +1,7 @@
+graph TD
+    Operator --> API[Browser Control API]
+    API --> Profiles[Profile Loader]
+    API --> Pool[Session Pool]
+    Pool --> Backend[Backend Transport]
+    Backend --> Mock[Mock Backend]
+    Backend --> Playwright[Playwright Backend]

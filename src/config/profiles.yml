@@ -1,0 +1,15 @@
+profiles:
+  - id: market-intel
+    user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36
+    locale: en-US
+    timezone: America/New_York
+    viewport:
+      width: 1366
+      height: 768
+  - id: outreach-review
+    user_agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_4) AppleWebKit/537.36 Chrome/121.0.0.0 Safari/537.36
+    locale: en-GB
+    timezone: Europe/London
+    viewport:
+      width: 1440
+      height: 900
